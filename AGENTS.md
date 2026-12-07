@@ -6,7 +6,7 @@ Instructions for AI coding agents in this repository. Human contributors: see [C
 
 HACS custom integration `automation_pause`. It pauses any Home Assistant automation for a set time and turns it on again by itself. The pause survives a restart. The integration ships its own card (`custom:automation-pause-card`) and a sidebar dashboard that holds it.
 
-The repository is public on GitHub (`straybiker/HA-Automation-Pause-and-Resume`). `docs/behaviour.md` is the specification. `docs/PLAN.md` is the build plan.
+The repository is public on GitHub (`straybiker/HA-Automation-Pause-and-Resume`). `docs/PLAN.md` is the build plan.
 
 ## Map
 
