@@ -4,6 +4,7 @@ Thank you for your help. Report bugs and ideas as [issues](https://github.com/st
 
 ## Read first
 
+- [AGENTS.md](AGENTS.md): the map of the code, the rules and the traps. AI coding agents read it; it is a short start for people too.
 - [docs/behaviour.md](docs/behaviour.md): the specification of the pause rules.
 - [docs/frontend-strings.md](docs/frontend-strings.md): the card's strings and how its parts map to Home Assistant's own automation list.
 

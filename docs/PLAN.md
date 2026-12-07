@@ -45,7 +45,7 @@ A core contribution is the only way to put the pause action into the built-in Se
   - `manifest.json` with `after_dependencies: ["frontend", "lovelace"]`, `iot_class: calculated`.
   - `tests/ha/test_dashboard.py` (fixture `async_setup_component(hass, "lovelace", {})`), `test_manifest.py`, `test_translations.py`, `conftest.py` with `collect_ignore = ["ha"]` when `pytest-homeassistant-custom-component` is missing (Windows), `scripts/test-ha.ps1` + `ha-tests.Dockerfile` for the full run.
   - CI: `test.yml` (pytest on Python 3.14, weekly cron, separate pinned `ruff check` + `ruff format --check` job), `validate.yml` (hassfest + `hacs/action`), `release.yml` (tag must equal `manifest.json` version).
-  - Repo files: `CLAUDE.md`, `CONTRIBUTING.md`, `docs/`, `brand/` icons (256 and 512 px), `strings.json` identical to `translations/en.json`, plus `nl.json`.
+  - Repo files: `AGENTS.md` (with `CLAUDE.md` importing it), `CONTRIBUTING.md`, `docs/`, `brand/` icons (256 and 512 px), `strings.json` identical to `translations/en.json`, plus `nl.json`.
   - Release: same version in `manifest.json` and `pyproject.toml`, GitHub release with tag `v<version>`, pre-releases `0.x.y-beta.N`.
   - Commit subjects: imperative, sentence case, no prefix.
 - Neither EV Charge Control nor the other integrations ship JS. The card, its build and its registration are new work.
@@ -76,7 +76,7 @@ custom_components/automation_pause/
 frontend-src/        TypeScript + Lit + esbuild, vitest
 tests/  tests/ha/
 scripts/test-ha.ps1  ha-tests.Dockerfile
-docs/  CLAUDE.md  CONTRIBUTING.md  README.md  LICENSE
+docs/  AGENTS.md  CLAUDE.md  CONTRIBUTING.md  README.md  LICENSE
 hacs.json  pyproject.toml  requirements-dev.txt
 .github/workflows/test.yml  validate.yml  release.yml
 ```
